@@ -1,0 +1,74 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "KOS Arduino Board Catalogue",
+  "type": "object",
+  "required": [
+    "schema",
+    "boards"
+  ],
+  "properties": {
+    "schema": {
+      "const": 1
+    },
+    "updated": {
+      "type": "string"
+    },
+    "app": {
+      "type": "string"
+    },
+    "boards": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "display_name",
+          "family",
+          "package_status",
+          "package_url",
+          "package_sha256",
+          "package_bytes"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "display_name": {
+            "type": "string"
+          },
+          "family": {
+            "type": "string"
+          },
+          "package_status": {
+            "enum": [
+              "planned",
+              "testing",
+              "available",
+              "disabled"
+            ]
+          },
+          "package_url": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "package_sha256": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "pattern": "^[a-f0-9]{64}$"
+          },
+          "package_bytes": {
+            "type": [
+              "integer",
+              "null"
+            ],
+            "minimum": 0
+          }
+        }
+      }
+    }
+  }
+}
