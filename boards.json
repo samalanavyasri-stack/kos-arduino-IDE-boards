@@ -11,11 +11,11 @@
       "flash_bytes": 4194304,
       "cpu_mhz_default": 80,
       "upload_baud_default": 115200,
-      "package_status": "planned",
+      "package_status": "testing",
       "package_url": null,
       "package_sha256": null,
       "package_bytes": null,
-      "notes": "Arduino ESP8266 core board nodemcuv2. Requires Android-compatible ESP8266 toolchain, linker, core and esptool-style USB uploader."
+      "notes": "ESP8266 Arduino core 3.1.2 / NodeMCU FQBN: Linux-host Blink, Serial, and ESP8266WiFi builds passed; invalid sketch rejected. Android-compatible offline runtime and USB uploader are not yet qualified. No installable package is published."
     },
     {
       "id": "esp32doit-devkit-v1",
