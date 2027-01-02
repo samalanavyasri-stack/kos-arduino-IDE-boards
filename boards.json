@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-26",
+  "updated": "2027-01-02",
   "app": "KOS ARDUINO LAB",
   "boards": [
     {
@@ -11,11 +11,11 @@
       "flash_bytes": 4194304,
       "cpu_mhz_default": 80,
       "upload_baud_default": 115200,
-      "package_status": "testing",
-      "package_url": null,
-      "package_sha256": null,
-      "package_bytes": null,
-      "notes": "ESP8266 Arduino core 3.1.2 / NodeMCU FQBN: Linux-host Blink, Serial, and ESP8266WiFi builds passed; invalid sketch rejected. Android-compatible offline runtime and USB uploader are not yet qualified. No installable package is published."
+      "package_status": "available",
+      "package_url": "https://github.com/samalanavyasri-stack/kos-arduino-IDE-boards/releases/download/esp8266-3.1.2-v23/KOS-NodeMCU-3.1.2-v23.zip",
+      "package_sha256": "250b2dec6726798dec86895d05de0661cbb1f998b1b034f4601cc41e43b6087c",
+      "package_bytes": 26494805,
+      "notes": "Optional Arduino ESP8266 core 3.1.2 package for KOS ARDUINO LAB V2.3.1/V2.4 Beta on supported ARM64 Android devices. Offline Blink, Serial and WiFi scan compilation and invalid-sketch rejection passed in Android diagnostics; diagnostic v0.5 verified automatic FTDI USB flashing, flash MD5 and LED operation. Release asset SHA-256 matches the pinned package. User confirmed package verification and testing; managed-tablet USB access and other adapter variants are not qualified."
     },
     {
       "id": "esp32doit-devkit-v1",
